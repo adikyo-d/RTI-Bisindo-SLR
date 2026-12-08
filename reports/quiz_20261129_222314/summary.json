@@ -1,0 +1,34 @@
+{
+  "n_trials": 2,
+  "n_correct": 0,
+  "accuracy": 0.0,
+  "avg_latency_s": 0.005944503500359133,
+  "per_class": {
+    "D": {
+      "total": 1,
+      "correct": 0
+    },
+    "P": {
+      "total": 1,
+      "correct": 0
+    }
+  },
+  "trials": [
+    {
+      "index": 0,
+      "target": "D",
+      "predicted": "A",
+      "correct": false,
+      "confidence": 0.9,
+      "latency_s": 0.0068396009992284235
+    },
+    {
+      "index": 1,
+      "target": "P",
+      "predicted": "A",
+      "correct": false,
+      "confidence": 0.9,
+      "latency_s": 0.005049406001489842
+    }
+  ]
+}

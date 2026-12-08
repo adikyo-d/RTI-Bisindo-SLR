@@ -1,0 +1,7 @@
+myenv/
+__pycache__/
+runs/
+*.cache
+transcripts/
+*.pt
+!models/best.pt

@@ -1,0 +1,5 @@
+pandas
+numpy
+ultralytics
+mediapipe>=1.2.3
+pyspellchecker>=0.9
